@@ -51,5 +51,9 @@ Open http://localhost:5173. Vite forwards `/api` requests to port 5000. If you c
 ## API
 `POST /api/auth/register`, `POST /api/auth/login`, `GET|PUT /api/profile`, `PUT /api/profile/password`, `GET|POST /api/tasks`, `GET|PATCH|DELETE /api/tasks/:id`
 
-## Screenshots
-Add screenshots here after running the app.
+
+
+
+
+![Login](screenshots/login.png)
+![Tasks](screenshots/tasks.png)
